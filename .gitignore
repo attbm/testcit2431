@@ -1,0 +1,11 @@
+## Bỏ qua các thư mục build của Visual Studio
+DemoQLHS/[Bb]in/
+DemoQLHS/[Oo]bj/
+
+## Bỏ qua các file cấu hình và cache tạm
+.vs/
+*.user
+*.suo
+
+# Visual Studio Code cache
+.vscode/
